@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap');
+
+.loginContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: radial-gradient(circle at 15% 15%, rgba(37, 99, 235, 0.2) 0%, transparent 45%), 
+              radial-gradient(circle at 85% 85%, rgba(79, 70, 229, 0.2) 0%, transparent 45%), 
+              #0f172a;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* Card Shell with Glassmorphism */
+.loginCard {
+  width: 100%;
+  max-width: 1100px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 30px 60px -12px rgba(15, 23, 42, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.1);
+  display: flex;
+  overflow: hidden;
+  min-height: 650px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* --- Left Image Panel --- */
+.imagePanel {
+  flex: 1.3;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.imagePanel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.1) 0%, rgba(15, 23, 42, 0.4) 100%);
+  pointer-events: none;
+}
+
+.bannerImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.imagePanel:hover .bannerImage {
+  transform: scale(1.02);
+}
+
+/* --- Right Form Panel --- */
+.formPanel {
+  flex: 1;
+  padding: 56px 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #ffffff;
+}
+
+.titleContainer {
+  margin-bottom: 32px;
+}
+
+.brandLogo {
+  height: 48px;
+  object-fit: contain;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.titleText {
+  color: #0f172a !important;
+  font-family: 'Outfit', sans-serif !important;
+  font-size: 30px !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.6px;
+  line-height: 1.25 !important;
+  margin: 0 0 8px 0 !important;
+}
+
+.subtitleText {
+  color: #64748b !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+}
+
+/* AntD Inputs Styling Override */
+.customInput {
+  border-radius: 12px !important;
+  height: 48px !important;
+  font-size: 15px !important;
+  border-color: #cbd5e1 !important;
+  background: #f8fafc !important;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.customInput:hover {
+  border-color: #94a3b8 !important;
+  background: #ffffff !important;
+}
+
+.customInput:focus,
+.customInput:focus-within {
+  border-color: #2563eb !important;
+  background: #ffffff !important;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12) !important;
+}
+
+/* Primary Button */
+.submitBtn {
+  height: 50px !important;
+  border-radius: 12px !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.3px !important;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+  border: none !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.32) !important;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  cursor: pointer;
+}
+
+.submitBtn:hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%) !important;
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.45) !important;
+  transform: translateY(-1px) !important;
+}
+
+.submitBtn:active {
+  transform: translateY(0) !important;
+}
+
+/* Responsive collapse for small screens */
+@media (max-width: 900px) {
+  .loginCard {
+    flex-direction: column;
+  }
+  .imagePanel {
+    flex: none;
+    height: 260px;
+  }
+  .formPanel {
+    padding: 36px 24px;
+  }
+}

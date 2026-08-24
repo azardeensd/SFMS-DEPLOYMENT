@@ -1,0 +1,96 @@
+.container {
+  padding: 16px 24px;
+  background-color: #ecf0f5;
+  min-height: 100vh;
+  font-family: 'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.pageTitle {
+  font-size: 24px;
+  font-weight: 500;
+  color: #333333;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.cardBox {
+  border-radius: 3px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+  background: #ffffff;
+}
+
+.filterRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 20px;
+  align-items: flex-end;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #008a00;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.checkIcon {
+  font-size: 15px;
+}
+
+.selectInput {
+  width: 100%;
+  border-radius: 0px !important;
+}
+
+.selectInput :global(.ant-select-selector) {
+  border-color: #008a00 !important;
+  border-radius: 2px !important;
+}
+
+.tableWrapper {
+  margin-bottom: 20px;
+}
+
+.oeeTable :global(.ant-table-thead > tr > th) {
+  background-color: #f8f8f8 !important;
+  color: #333333;
+  font-weight: 700;
+  font-size: 13px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.oeeTable :global(.ant-table-tbody > tr > td) {
+  font-size: 13px;
+  padding: 6px 10px !important;
+}
+
+.footerRow {
+  display: flex;
+  justify-content: flex-start;
+  padding-top: 10px;
+}
+
+.saveBtn {
+  background-color: #008a00 !important;
+  border-color: #008a00 !important;
+  border-radius: 3px !important;
+  font-weight: 600;
+  padding: 0 24px;
+  height: 36px;
+}
+
+.saveBtn:hover {
+  background-color: #006800 !important;
+  border-color: #006800 !important;
+}

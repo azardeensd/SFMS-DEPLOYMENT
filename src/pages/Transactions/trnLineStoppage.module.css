@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap');
+
+:root {
+  --trn-bg-glow: radial-gradient(circle at 10% 20%, rgba(220, 38, 38, 0.05) 0%, rgba(147, 51, 234, 0.03) 50%, transparent 100%);
+  --text-dark: #0f172a;
+  --border-subtle: #e2e8f0;
+  --trn-accent-gradient: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+.container {
+  padding: 24px;
+  background: #ffffff;
+  background-image: var(--trn-bg-glow);
+  min-height: 82vh;
+  border-radius: 20px;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  box-shadow: 
+    0 10px 25px -5px rgba(220, 38, 38, 0.05),
+    0 8px 10px -6px rgba(15, 23, 42, 0.03),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  font-family: 'Plus Jakarta Sans', 'Outfit', sans-serif;
+  animation: slideUpFade 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  box-sizing: border-box;
+  position: relative;
+}
+
+.container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 4px;
+  background: var(--trn-accent-gradient);
+  border-radius: 4px 4px 0 0;
+}
+
+.headerSection {
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.pageTitle {
+  font-size: 26px !important;
+  font-weight: 800 !important;
+  color: var(--text-dark) !important;
+  margin: 0 !important;
+  font-family: 'Outfit', sans-serif !important;
+  letter-spacing: -0.6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.titleIconWrapper {
+  background-color: #fef2f2;
+  border: 1px solid #fee2e2;
+  border-radius: 10px;
+  padding: 8px 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+}
+
+.titleIcon {
+  font-size: 24px;
+}
+
+.formWrapper {
+  margin-bottom: 24px;
+}
+
+.formCard {
+  border-radius: 14px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.02) !important;
+  height: 100%;
+}
+
+.cardBody {
+  padding: 20px !important;
+}
+
+.cardTitle {
+  font-weight: 700;
+  font-size: 15px;
+  color: #1e293b;
+}
+
+.fieldLabel {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.subFieldLabel {
+  font-weight: 600;
+  font-size: 13px;
+  color: #475569;
+}
+
+.modalFieldLabel {
+  font-weight: 600;
+}
+
+.readOnlyInput {
+  background-color: #f8fafc !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+  font-weight: 600 !important;
+  border-radius: 6px !important;
+}
+
+.lotoRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.lotoToggleGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lotoLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.submitBtn {
+  border-radius: 8px !important;
+  padding: 0 24px !important;
+  font-weight: 600 !important;
+}
+
+.resetBtn {
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  border-color: #cbd5e1 !important;
+  color: #475569 !important;
+}
+
+.resetBtn:hover {
+  border-color: #94a3b8 !important;
+  color: #0f172a !important;
+  background-color: #f1f5f9 !important;
+}
+
+.modalTitle {
+  font-weight: 700;
+  font-size: 18px;
+  color: #1e293b;
+}
+
+.modalForm {
+  margin-top: 16px;
+}
+
+.modalActions {
+  text-align: right;
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+
+.iconBtn {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  cursor: pointer;
+}
+
+.btnIconImg {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.stopBtn {
+  background-color: #f3220a !important;
+  border-color: #eaecee !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+.stopBtn:hover {
+  background-color: #d41313 !important;
+  border-color: #2563eb !important;
+}
+
+.openStatus {
+  color: #f5222d;
+  font-weight: bold;
+}
+
+.closedStatus {
+  color: #52c41a;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.noMarginBottom {
+  margin-bottom: 0 !important;
+}
+
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

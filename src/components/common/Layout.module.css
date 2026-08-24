@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-app: #f8fafc;
+  --bg-content: #ffffff;
+  --border-subtle: #e2e8f0;
+  --shadow-card: 0 1px 3px 0 rgba(15, 23, 42, 0.03), 0 1px 2px -1px rgba(15, 23, 42, 0.03);
+}
+
+/* Base Layout Shell */
+.layoutContainer {
+  min-height: 100vh;
+  background-color: var(--bg-app);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main Content Wrapper (Between Header/Sidebar and Footer) */
+.content {
+  margin: 24px;
+  padding: 0;
+  min-height: calc(100vh - 112px); /* Accounts for header + margin offsets */
+  background: transparent;
+  overflow: initial;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Main Inner Workspace Canvas */
+
+/* --- Responsive Layout Adjustments --- */
+@media (max-width: 992px) {
+  .content {
+    margin: 16px;
+  }
+  .contentInner {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 576px) {
+  .content {
+    margin: 12px 8px;
+  }
+  .contentInner {
+    padding: 16px;
+    border-radius: 12px;
+  }
+}

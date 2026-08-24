@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Outfit:wght@600;700&display=swap');
+
+/* --- Toolbar Controls --- */
+.toolbarRow {
+  margin-bottom: 18px;
+}
+
+.searchInput {
+  width: 260px !important;
+  border-radius: 12px !important;
+  border: 1px solid #cbd5e1 !important;
+  height: 40px !important;
+  background: #ffffff !important;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03) !important;
+}
+
+.searchInput:focus,
+.searchInput:hover {
+  border-color: #2563eb !important;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.12) !important;
+}
+
+.searchIcon {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.bigBlueAddBtn {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  font-size: 15px !important;
+  height: 42px !important;
+  padding: 0 22px !important;
+  border-radius: 12px !important;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.32) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.bigBlueAddBtn:hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%) !important;
+  box-shadow: 0 8px 22px rgba(37, 99, 235, 0.45) !important;
+  transform: translateY(-1px) !important;
+}
+
+.exportExcelBtn {
+  height: 42px !important;
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  border-color: #cbd5e1 !important;
+  color: #334155 !important;
+  transition: all 0.2s ease !important;
+}
+
+.exportExcelBtn:hover {
+  border-color: #16a34a !important;
+  color: #16a34a !important;
+  background: #f0fdf4 !important;
+}
+
+/* --- Table Header & Container --- */
+.container :global(.ant-table-wrapper) {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 30px -5px rgba(3, 73, 236, 0.04), 0 4px 6px -2px rgba(15, 23, 42, 0.02);
+  background: #ffffff;
+}
+
+.container :global(.ant-table-thead > tr > th),
+.container :global(.ant-table-thead .ant-table-cell) {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1d4ed8 100%) !important;
+  color: #ffffff !important;
+  font-family: 'Outfit', sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  border-bottom: 2px solid #334155 !important;
+  padding: 14px 18px !important;
+}
+
+.container :global(.ant-table-thead > tr > th .ant-table-column-sorter) {
+  color: #94a3b8 !important;
+}
+
+.container :global(.ant-table-thead > tr > th.ant-table-column-has-sorters:hover) {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1d4ed8 100%) !important;
+}
+
+.container :global(.ant-table-tbody > tr > td) {
+  padding: 14px 18px !important;
+  color: #1e293b !important;
+  font-size: 14px !important;
+  font-weight: 500;
+  border-bottom: 1px solid #f1f5f9 !important;
+  transition: background-color 0.15s ease !important;
+}
+
+.container :global(.ant-table-tbody > tr:hover > td) {
+  background-color: #f8fafc !important;
+}
+
+/* --- Pagination Controls --- */
+.container :global(.ant-pagination) {
+  padding: 16px 20px !important;
+  margin: 0 !important;
+  border-top: 1px solid #f1f5f9;
+}
+
+.container :global(.ant-pagination-item-active) {
+  border-color: #2563eb !important;
+  background-color: #2563eb !important;
+  border-radius: 8px !important;
+}
+
+.container :global(.ant-pagination-item-active a) {
+  color: #ffffff !important;
+}
+
+.container :global(.ant-pagination-item) {
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+}
